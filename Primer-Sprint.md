@@ -8,10 +8,10 @@
 - Añadir licencias, documentación y la wiki donde tengamos registro de cada uno de los Sprints.
 
 ## Sprint Review:
-Se han logrado todos los objetivos del sprint salvo la exposición debido a la falta de tiempo en clase para realizarla pero queda vista a realizarla durante el segundo sprint. Además, se ha considerado que los objetivos de este sprint eran demasiado reducidos por lo que se decidió también crear una primera versión MVP para poder ir complementándola en futuros sprints, por iniciativa de uno de los miembros del equipo.
+Se han logrado todos los objetivos del sprint salvo la exposición debido a la falta de tiempo en clase para realizarla pero queda vista a realizarla durante el segundo sprint. Además, se ha considerado que los objetivos de este sprint eran demasiado reducidos por lo que se decidió también crear una primera versión MVP para poder ir complementándola en futuros sprints, por iniciativa de uno de los miembros del equipo. Además en esta fase se decidieron los objetivos del siguiente Sprint (Sprint planning) que estarán documentados en la hoja correspondiente.
 
 ## Sprint Retrospective:
-En general el equipo considera de que el trabajo de este sprint inicial ha sido muy satisfactorio y se cree que deberíamos seguir por este camino. El principal problema ha sido la falta de previsión con la planificación del sprint pues al poco de comenzarlo nos dimos cuenta de que lo planificado era demasiado conservador, por lo que decidimos complementarlo con la creación de una versión primitiva de nuestro MVP. Sin embargo, creímos que era un poco pobre y uno de los integrantes propuso completarla. Además en esta fase se decidieron los objetivos del siguiente Sprint (Sprint planning) que estarán documentados en la hoja correspondiente:
+En general el equipo considera de que el trabajo de este sprint inicial ha sido muy satisfactorio y se cree que deberíamos seguir por este camino. El principal problema ha sido la falta de previsión con la planificación del sprint pues al poco de comenzarlo nos dimos cuenta de que lo planificado era demasiado conservador, por lo que decidimos complementarlo con la creación de una versión primitiva de nuestro MVP. Sin embargo, creímos que era un poco pobre y uno de los integrantes propuso completarla. En resumen creemos que el equipo ha realizado un buen trabajo pero deberíamos mejorar nuestras estimaciones de objetivos para los sprints.
 
 ### Documentacion auxiliar
 - Presentación: https://docs.google.com/presentation/d/13Zj3vaPLyBvaLjcsb8fe4QZFU6ODuAaYIT8MFqxArok/edit?usp=sharing
