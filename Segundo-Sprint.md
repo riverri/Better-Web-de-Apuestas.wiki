@@ -1,4 +1,4 @@
-# Segundo Sprint
+# Documentación del Segundo Sprint (3/10 - 17/10)
 ## Sprint planing
  - Desarrollar el acceso a la aplicación y la creación de cuenta 
  - Realizar testing y pruebas sobre el MVP realizado en el sprint anterior (Búsqueda de bugs)
