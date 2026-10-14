@@ -25,6 +25,7 @@
 
 **Sprints**
 - [Primer Sprint](Primer-Sprint)
+- [Segundo Sprint](Segundo-Sprint)
 
 **Ayuda**
 - [Preguntas frecuentes](Preguntas-frecuentes)
