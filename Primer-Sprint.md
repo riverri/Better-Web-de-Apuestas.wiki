@@ -1,6 +1,6 @@
 # Documentación del primer sprint (19/09 - 3/10)
 
-## Objetivo del Sprint:
+## Sprint Planning (Objetivos del sprint):
 - Redactar las historias de usuario que conforman nuestra primera versión del product backlog.
 - Revisar con el equipo las especificaciones necesarias para conformar el MVP (Producto Mínimo Viable).
 - Asegurarse de que todos los integrantes del grupo tengan acceso al repositorio.
