@@ -17,15 +17,23 @@ En general el equipo considera de que el trabajo de este sprint inicial ha sido 
 ## Sprint Backlog
 Se ha divido en dos secciones: una para lo que se tenía previsto desarrollar en este Sprint y otra para las que se desarrollar de manera adicional a lo planeado.
  - HU-01: Alta de Competiciones y equipos
- - HU-02: Forma reciente de los equipos
  - HU-08: Catálogo de apuestas
  - HU-11: Registro de cuenta
  - HU-12: Inicio de sesión
+ - HU-13: Consultar saldo
  - HU-18: Eliminar cuenta
  - HU-19: Catálogo por deporte y fecha
- - HU-46: Eliminar o modificar un evento
+ - HU-46: Editar o modificar un evento
 
 La Historias que se desarrollaron de forma adicional fueron:
+ - HU-02: Forma reciente de los equipos
+ - HU-04: Introducir resultado
+ - HU-05: Anular evento
+ - HU-23: Apuesta simple
+ - HU-24: Apuestas activas
+ - HU-26: Cancelar Apuesta
+ - HU-27: Cambiar Importe
+ - HU-47: Cambiar nombre y contraseña
 
 ### Documentacion auxiliar
 - Presentación: https://docs.google.com/presentation/d/13Zj3vaPLyBvaLjcsb8fe4QZFU6ODuAaYIT8MFqxArok/edit?usp=sharing
