@@ -20,6 +20,7 @@
 **Proceso**
 - [Proceso Scrum](Proceso-Scrum)
 - [Historias de usuario](Historias-de-usuario)
+- [Gestión de riesgos](Gestión-de-riesgos)
 - [Revisión de fallos](Revisión-de-fallos)
 - [Cómo contribuir](Cómo-contribuir)
 
