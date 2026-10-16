@@ -14,5 +14,18 @@ Se han logrado todos los objetivos del sprint salvo la exposición debido a la f
 ## Sprint Retrospective:
 En general el equipo considera de que el trabajo de este sprint inicial ha sido muy satisfactorio y se cree que deberíamos seguir por este camino. El principal problema ha sido la falta de previsión con la planificación del sprint pues al poco de comenzarlo nos dimos cuenta de que lo planificado era demasiado conservador, por lo que decidimos complementarlo con la creación de una versión primitiva de nuestro MVP. Sin embargo, creímos que era un poco pobre y uno de los integrantes propuso completarla. En resumen creemos que el equipo ha realizado un buen trabajo pero deberíamos mejorar nuestras estimaciones de objetivos para los sprints.
 
+## Sprint Backlog
+Se ha divido en dos secciones: una para lo que se tenía previsto desarrollar en este Sprint y otra para las que se desarrollar de manera adicional a lo planeado.
+ - HU-01: Alta de Competiciones y equipos
+ - HU-02: Forma reciente de los equipos
+ - HU-08: Catálogo de apuestas
+ - HU-11: Registro de cuenta
+ - HU-12: Inicio de sesión
+ - HU-18: Eliminar cuenta
+ - HU-19: Catálogo por deporte y fecha
+ - HU-46: Eliminar o modificar un evento
+
+La Historias que se desarrollaron de forma adicional fueron:
+
 ### Documentacion auxiliar
 - Presentación: https://docs.google.com/presentation/d/13Zj3vaPLyBvaLjcsb8fe4QZFU6ODuAaYIT8MFqxArok/edit?usp=sharing
