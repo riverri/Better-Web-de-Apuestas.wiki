@@ -6,6 +6,7 @@
 - Asegurarse de que todos los integrantes del grupo tengan acceso al repositorio.
 - Crear una pequeña presentación para exponer nuestro progreso a la clase.
 - Añadir licencias, documentación y la wiki donde tengamos registro de cada uno de los Sprints.
+- Desarrollar una primera versión del MVP que contenga la sespecificaciones detalladas en el Sprint Backlog
 
 ## Sprint Review:
 Se han logrado todos los objetivos del sprint salvo la exposición debido a la falta de tiempo en clase para realizarla pero queda vista a realizarla durante el segundo sprint. Además, se ha considerado que los objetivos de este sprint eran demasiado reducidos por lo que se decidió también crear una primera versión MVP para poder ir complementándola en futuros sprints, por iniciativa de uno de los miembros del equipo. Además en esta fase se decidieron los objetivos del siguiente Sprint (Sprint planning) que estarán documentados en la hoja correspondiente.
