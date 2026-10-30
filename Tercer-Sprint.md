@@ -2,8 +2,8 @@
 
 > Acta del sprint, por completar por el equipo. Esta página se publica sola en la wiki desde `docs/scrum/sprints/sprint-3.md`: para cambiarla, edita ese archivo.
 
-## Sprint Planning (_fecha_)
-- **Asistentes:**
+## Sprint Planning (21/10/26)
+- **Asistentes: Carlos Jurado, Ling Ji, Carlos Martín-Salas, David Ortega, Jaime Martín**
 - **Sprint Goal:**
 - **Capacidad del equipo (horas):**
 - **Acciones de la retrospectiva anterior que se incluyen:**
@@ -15,7 +15,7 @@
 ## Daily scrums
 - **_fecha_:**
 
-## Sprint Review (_fecha_)
+## Sprint Review (20/10/26-03/11/26)
 - **Historias completadas:**
 - **Historias no completadas (vuelven al Product Backlog):**
 - **Horas reales frente a estimadas:**
