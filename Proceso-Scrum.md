@@ -33,7 +33,7 @@ Las actas se editan en el repositorio, en `docs/scrum/sprints/sprint-N.md`, y se
 
 ## Artefactos en GitHub
 - **Product Backlog:** [`docs/scrum/product-backlog.md`](https://github.com/riverri/IS1/blob/main/docs/scrum/product-backlog.md), 35 filas ordenadas y priorizadas.
-- **Sprint Backlog:** desde el Sprint 4, en el [grafo del equipo](https://grafo-better.vercel.app) (ver la [decisión 0003](https://github.com/riverri/IS1/blob/main/docs/decisiones/0003-seguimiento-en-el-grafo.md)); los issues siguen en el tablero de GitHub Projects. Columnas: Product Backlog → Sprint Backlog → En curso → En revisión → Terminado. Como mucho **1 tarea en curso por persona**.
+- **Sprint Backlog:** desde el Sprint 4, en el [grafo del equipo](https://grafo-better.vercel.app) (o [en solo lectura, sin cuenta](https://grafo-better.vercel.app/?presentacion=8FeSBocO1rjfr6U1N9CJ1BBq); ver la [decisión 0003](https://github.com/riverri/IS1/blob/main/docs/decisiones/0003-seguimiento-en-el-grafo.md)); los issues siguen en el tablero de GitHub Projects. Columnas: Product Backlog → Sprint Backlog → En curso → En revisión → Terminado. Como mucho **1 tarea en curso por persona**.
 - **Incremento:** la rama `main` al terminar el sprint.
 
 ## Definition of Ready
