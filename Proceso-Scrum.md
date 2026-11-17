@@ -11,6 +11,8 @@ Sprints de dos semanas. El acta de cada uno (planificación, review, retrospecti
 | 1 | 19/09 – 3/10 | [Primer Sprint](Primer-Sprint) · el código se hizo en 12 [iteraciones](https://github.com/riverri/IS1/tree/main/docs/scrum/sprints/iteraciones) el 1 y el 2 de octubre |
 | 2 | 3/10 – 17/10 | [Segundo Sprint](Segundo-Sprint) |
 | 3 | _por completar_ | [Tercer Sprint](Tercer-Sprint) |
+| 4 | 4/11 – 17/11 | [Cuarto Sprint](Cuarto-Sprint) |
+| 5 | 18/11 – 1/12 | [Quinto Sprint](Quinto-Sprint) |
 
 Las actas se editan en el repositorio, en `docs/scrum/sprints/sprint-N.md`, y se publican solas en la wiki. Para el siguiente sprint, copia la [plantilla](https://github.com/riverri/IS1/blob/main/docs/scrum/sprints/plantilla-sprint.md).
 
@@ -33,7 +35,7 @@ Las actas se editan en el repositorio, en `docs/scrum/sprints/sprint-N.md`, y se
 
 ## Artefactos en GitHub
 - **Product Backlog:** [`docs/scrum/product-backlog.md`](https://github.com/riverri/IS1/blob/main/docs/scrum/product-backlog.md), 35 filas ordenadas y priorizadas.
-- **Sprint Backlog:** desde el Sprint 4, en el [grafo del equipo](https://grafo-better.vercel.app) (o [en solo lectura, sin cuenta](https://grafo-better.vercel.app/?presentacion=8FeSBocO1rjfr6U1N9CJ1BBq); ver la [decisión 0003](https://github.com/riverri/IS1/blob/main/docs/decisiones/0003-seguimiento-en-el-grafo.md)); los issues siguen en el tablero de GitHub Projects. Columnas: Product Backlog → Sprint Backlog → En curso → En revisión → Terminado. Como mucho **1 tarea en curso por persona**.
+- **Sprint Backlog:** desde el Sprint 4, en el [grafo del equipo](https://grafo-better.vercel.app) (ver la [decisión 0003](https://github.com/riverri/IS1/blob/main/docs/decisiones/0003-seguimiento-en-el-grafo.md)); los issues siguen en el tablero de GitHub Projects. Columnas: Product Backlog → Sprint Backlog → En curso → En revisión → Terminado. Como mucho **1 tarea en curso por persona**.
 - **Incremento:** la rama `main` al terminar el sprint.
 
 ## Definition of Ready
